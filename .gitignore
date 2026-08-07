@@ -1,0 +1,44 @@
+# Python / Django
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+.python-version
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+backend/venv/
+backend/.venv/
+
+# Database & Media
+*.sqlite3
+db.sqlite3
+backend/db.sqlite3
+backend/media/
+media/
+
+# Secrets & Environment variables
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Node / React / Vite
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+.npm
+*.log
+
+# IDE & System
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
